@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+
+# Environments (and local secrets like .env)
+.env
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors
+.vscode/
+.idea/
+
+# Caches
+.mypy_cache/
+.pytest_cache/
+
+# Downloaded datasets & generated outputs (repo root)
+/benchmark_origin/
+/benchmark_exps/
+/runs/

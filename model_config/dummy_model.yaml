@@ -1,0 +1,13 @@
+name: "dummy_model"
+provider: "dummy"
+quantized: null
+tokenizer_name: "dummy_model"
+dtype: "float16"
+batch_size: 10
+max_length: null
+generation_args: {
+    "skip_special_tokens": true,
+    "temperature": 1.0,
+    "top_p": 1.0
+}
+trust_remote_code: true

@@ -1,0 +1,18 @@
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.10.*
+  - pip
+  - pip:
+      - vllm==0.17.1
+      - transformers
+      - ipykernel
+      - numpy
+      - pandas
+      - datasets
+      - ijson
+      - pydantic
+      - pyyaml
+      - notebook
